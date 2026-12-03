@@ -60,14 +60,14 @@ jobs:
          host: ${{ secrets.TEST_HOST_IP }}
          port: 22
          user: jelastic
-         key: ${{ secrets.SSH_KEY }}
+         key: ${{ secrets.DEPLOY_SSH_KEY }}
 
       - name: Update
         uses: appleboy/ssh-action@v1.0.3
         with:
           host: ${{ secrets.TEST_HOST_IP }}
           username: jelastic
-          key: ${{ secrets.SSH_KEY }}
+          key: ${{ secrets.DEPLOY_SSH_KEY }}
           port: 22
           script: |
             rm -rf /tmp/public; tar -xzf /tmp/test-${{ env.REPO_NAME }}.tar.gz -C /tmp/;
