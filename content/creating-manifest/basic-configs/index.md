@@ -1332,7 +1332,7 @@ The error 11022 is ignored and gets to no crash report.
 The relative links functionality is intended to specify the JPS file’s base URL, in relation to which the subsequent links can be set throughout the manifest. This source destination (URL) can point either to the text of the file or its raw code. Therefore, it is passed in the manifest through the ***baseUrl*** parameter or specified while [importing](https://www.virtuozzo.com/application-management-docs/environment-export-import/) a corresponding JPS file via the Virtuozzo Application Management dashboard.          
 
 {{%note%}}
-> The *baseUrl* value declared within the manifest has higher priority than installation via URL (i.e. [Import](https://www.virtuozzo.com/application-management-docs/environment-export-import/)).                
+The *baseUrl* value declared within the manifest has higher priority than installation via URL (i.e. [Import](https://www.virtuozzo.com/application-management-docs/environment-export-import/)).                
 {{%/note%}}
 
 **Example**

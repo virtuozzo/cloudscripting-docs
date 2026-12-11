@@ -19,7 +19,7 @@ menu:
 
 # Custom Scripts
 
-You can write your custom scripts in Java or JavaScript. Inside these scripts, a set of client libraries for [Jelastic API](https://docs.jelastic.com/api/) methods calling is available. 
+You can write your custom scripts in Java or JavaScript. Inside these scripts, a set of client libraries for [Virtuozzo Application Management API](https://www.virtuozzo.com/application-management-api-docs/) methods calling is available. 
 You can bind your scripts to the ***onAfterReturn*** event to execute the required [actions](/actions/).                
 
 

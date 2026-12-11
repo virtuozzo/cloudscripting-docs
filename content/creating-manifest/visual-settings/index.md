@@ -2966,7 +2966,7 @@ Such buttons execute operations that are predefined within a JPS manifest.
 ![traffic-distributor](traffic-distributor.png)
 
 {{%note%}}
-> The JPS manifest should include the [*targetNodes*](#target-nodes) field in order to be displayed within the Add-ons section after installation, otherwise, it will be hidden.
+The JPS manifest should include the [*targetNodes*](#target-nodes) field in order to be displayed within the Add-ons section after installation, otherwise, it will be hidden.
 {{%/note%}}
 
 **Templates**

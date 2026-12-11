@@ -68,7 +68,7 @@ addons:
 {{< /tabs-item >}}
 {{< /tabs >}}
 
-In the example above, the [Jelastic API](https://docs.jelastic.com/api/) ***RestartNodes*** method is executed after the environment creation is completed. The compute node is restarted at the end of the manifest installation procedure. Herewith, the add-on is installed, if the *parent* manifest's installation type is *install*. When the add-on is installed, the **Add-ons** tab for the corresponding compute node becomes available at the dashboard.                                    
+In the example above, the [Virtuozzo Application Management API](https://www.virtuozzo.com/application-management-api-docs/) ***RestartNodes*** method is executed after the environment creation is completed. The compute node is restarted at the end of the manifest installation procedure. Herewith, the add-on is installed, if the *parent* manifest's installation type is *install*. When the add-on is installed, the **Add-ons** tab for the corresponding compute node becomes available at the dashboard.                                    
 
 ![new-addon](new-addon.png)                        
   

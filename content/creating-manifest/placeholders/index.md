@@ -551,7 +551,6 @@ The result of the example execution in [console](/troubleshooting/):
 [17:43:36 CS.toBase64]: END HANDLE EVENT: application/install
 [17:43:36 CS.toBase64]: END INSTALLATION: CS Placeholders - built-in data processing functions - toBase64  
 ```
-\  
 
 ### ${\*.fromBase64()}
 
@@ -622,7 +621,6 @@ The output in the [console](/troubleshooting/) should look like:
 [08:13:41 CS:Placeholders.fromBase64]: END HANDLE EVENT: application/install
 [08:13:42 CS:Placeholders.fromBase64]: END INSTALLATION: CS:Placeholders - built-in data processing functions] - fromBase64
 ```
-\  
 
 ### ${\*.md5()}
 
@@ -693,7 +691,6 @@ Check the output in the [console](/troubleshooting/):
 [08:17:01 CS:Placeholders.md5]: END HANDLE EVENT: application/install
 [08:17:02 CS:Placeholders.md5]: END INSTALLATION: CS:Placeholders - built-in data processing functions] - md5
 ```
-\  
 
 ### ${\*.join()}
 
@@ -872,7 +869,6 @@ Console output:
 [11:40:07 CS:Placeholders.join]: END HANDLE EVENT: application/install
 [11:40:07 CS:Placeholders.join]: END INSTALLATION: CS:Placeholders - built-in data processing functions - join
 ```
-\  
 
 ### ${\*.toJSON()}
 
@@ -975,7 +971,6 @@ Check the output for both placeholders ${\*.toJSON()} and ${\*.print()}:
 [12:49:40 CS:Placeholders.toJSON/print']: END HANDLE EVENT: application/install
 [12:49:40 CS:Placeholders.toJSON/print']: END INSTALLATION: CS:Placeholders - built-in data processing functions- toJSON/print'
 ```
-\  
 
 ### ${\*.contains()}
 
@@ -1067,7 +1062,6 @@ The result of such action is a Boolean value: *true* or *false*:
 [14:34:04 CS:Placeholders.contains]: END HANDLE EVENT: application/install
 [14:34:05 CS:Placeholders.contains]: END INSTALLATION: CS:Placeholders - built-in data processing functions] - contains
 ```
-\  
 
 ## Array Placeholders
 
@@ -1083,7 +1077,7 @@ Any array length placeholder can be defined within a manifest.
 ${nodes.cp.length},
 ${nodes.bl.extips.length}
 ```
-\  
+
 **Element by ID**    
 
 Each element has an index in the array. 
