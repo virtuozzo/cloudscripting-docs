@@ -2,7 +2,7 @@ languageCode: en-us
 theme: compose-master
 title: Cloud Scripting Documentation
 assetDir: "/themes/compose-master/static/"
-baseURL: "https://docs.cloudscripting.com/"
+baseURL: "https://www.virtuozzo.com/cloudscripting-docs/"
 canonifyURLs: true
 
 enableRobotsTXT: true
@@ -16,15 +16,15 @@ disableKinds:
 params:
   openGraphSiteName: Cloud Scripting Documentation
   readRedirects: true
-  hostName: docs.cloudscripting.com
+  hostName: www.virtuozzo.com/cloudscripting-docs
   pageSeoTitle: Cloud Scripting
   logo: vz_logo.svg
   logoClass: vz-logo
   logoWidth: 180
   logoHeight: 35
-  logoLink: https://docs.cloudscripting.com/
+  logoLink: https://www.virtuozzo.com/cloudscripting-docs/
   useWebp: true
-  errorPage: /404/
+  errorPage: /cloudscripting-docs/404/
   notice: Documentation Portal for Cloud Scripting
   # Theme features (docs-theme): "Suggest an improvement" link under every article (prefilled GitHub
   # issue), and the current page's headings (h2, h3) under its item in the sidebar.
